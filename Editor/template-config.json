@@ -24,6 +24,7 @@
     "https://github.com/Cysharp/CsprojModifier.git?path=src/CsprojModifier/Assets/CsprojModifier",
     "https://github.com/hatayama/uLoopMCP.git?path=/Packages/src",
     "https://github.com/void2610/liminal-palette.git",
+    "https://github.com/void2610/hexis.git",
     "https://github.com/void2610/cinematic-effect.git?path=Assets/CinematicEffect",
     "https://github.com/void2610/noema.git",
     "https://github.com/nowsprinting/test-helper.git",
@@ -35,6 +36,7 @@
   "testables": [
     "com.unity.inputsystem",
     "com.unity.ugui",
+    "com.void2610.hexis",
     "com.void2610.liminal-palette"
   ],
   "folderStructure": [
@@ -53,11 +55,6 @@
       "name": "my-unity-utils",
       "url": "https://github.com/void2610/my-unity-utils.git",
       "linkName": "Utils"
-    },
-    {
-      "name": "my-unity-settings",
-      "url": "https://github.com/void2610/my-unity-settings.git",
-      "linkName": "SettingsSystem"
     }
   ],
   "analyzers": {

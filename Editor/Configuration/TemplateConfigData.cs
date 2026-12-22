@@ -102,7 +102,8 @@ namespace Void2610.UnityTemplate.Editor
             "https://github.com/void2610/UnityToolbarExtension.git",
             "https://github.com/Cysharp/ZLogger.git?path=src/ZLogger.Unity/Assets/ZLogger.Unity",
             "https://github.com/Cysharp/CsprojModifier.git?path=src/CsprojModifier/Assets/CsprojModifier",
-            "https://github.com/hatayama/uLoopMCP.git?path=/Packages/src"
+            "https://github.com/hatayama/uLoopMCP.git?path=/Packages/src",
+            "https://github.com/void2610/hexis.git"
         };
         public string[] testables = new[]
         {
@@ -123,8 +124,7 @@ namespace Void2610.UnityTemplate.Editor
         };
         public SubmoduleConfig[] submodules = new[]
         {
-            new SubmoduleConfig { name = "my-unity-utils", url = "https://github.com/void2610/my-unity-utils.git", linkName = "Utils" },
-            new SubmoduleConfig { name = "my-unity-settings", url = "https://github.com/void2610/my-unity-settings.git", linkName = "SettingsSystem" }
+            new SubmoduleConfig { name = "my-unity-utils", url = "https://github.com/void2610/my-unity-utils.git", linkName = "Utils" }
         };
         public AnalyzersConfig analyzers = new AnalyzersConfig();
         public ConfigFileEntry[] configFiles = new[]

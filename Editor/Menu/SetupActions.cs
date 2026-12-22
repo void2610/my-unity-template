@@ -163,11 +163,6 @@ namespace Void2610.UnityTemplate.Editor
             SetupSubmoduleByLinkName("Utils");
         }
 
-        internal static void SetupSettingsSystemSubmodule()
-        {
-            SetupSubmoduleByLinkName("SettingsSystem");
-        }
-
         private static void SetupSubmoduleByLinkName(string linkName)
         {
             var config = TemplateConfig.Load();

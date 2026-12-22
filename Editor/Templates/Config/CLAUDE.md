@@ -84,7 +84,7 @@ API が不足する・挙動が不便・バグっぽい等の問題に当たっ�
 ### 自作ライブラリ (void2610)
 
 - **Utils** (my-unity-utils) - 再利用 Unity スクリプト群を `Assets/Scripts/Utils` にシンボリックリンクで取り込む。UI / Animation / Audio / Core / Debug / System 系（`SingletonMonoBehaviour`, `SeManager` / `BgmManager`, `DataPersistence`, `ExtendedMethods`, `SerializableDictionary` など）。
-- **SettingsSystem** (my-unity-settings) - ゲーム内設定システム（MVP）。設定項目の定義と UI への双方向バインドを提供する。
+- **hexis** - ゲーム内設定システム。項目をコードで定義すると、値の保存と復元、ゲームパッドで操作できる設定画面までがつながる。
 - **LiminalPalette** (liminal-palette) - ランタイムのコマンド / シナリオ実行基盤。`[LiminalCommand]` / `[LiminalScenario]` でランタイム検証を宣言的に書く（上記参照）。
 - **unity-coding-standards** - VUA カスタムアナライザ + `run-format.sh` + ツール運用ドキュメント（上記「コーディング規約・フォーマット」参照）。
 

@@ -171,7 +171,7 @@ ln -s ../../my-unity-utils Assets/Scripts/Utils
 ## 📚 関連リポジトリ
 
 - **[my-unity-utils](https://github.com/void2610/my-unity-utils)**: Utilsスクリプト集
-- **[my-unity-settings](https://github.com/void2610/my-unity-settings)**: ゲーム内設定システム
+- **[hexis](https://github.com/void2610/hexis)**: ゲーム内設定の定義・保存・設定画面
 - **[liminal-palette](https://github.com/void2610/liminal-palette)**: Unity用コマンドパレットシステム
 - **[cinematic-effect](https://github.com/void2610/cinematic-effect)**: 宣言的シネマティックエフェクト集（UniTask + LitMotion）
 - **[novel-kit](https://github.com/void2610/novel-kit)**: ノベルゲーム機能ライブラリ
