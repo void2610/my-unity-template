@@ -46,7 +46,7 @@ jobs:
       job-name: EditMode テスト
       test-mode: EditMode
       unity-version: "6000.3.10f1"
-      runner-labels: '["self-hosted", "macos", "apple-silicon"]'
+      runner-labels: '["self-hosted", "unity"]'
       artifact-name: test-results-editmode
       pr-number: ${{ github.event.pull_request.number || 0 }}
       # NuGet 復元は共通 submodule (my-unity-utils) の Editor メソッドを直接使用する。
@@ -66,7 +66,7 @@ jobs:
       job-name: PlayMode テスト
       test-mode: PlayMode
       unity-version: "6000.3.10f1"
-      runner-labels: '["self-hosted", "macos", "apple-silicon"]'
+      runner-labels: '["self-hosted", "unity"]'
       artifact-name: test-results-playmode
       extra-artifact-path: outputs/ui-visual
       pr-number: ${{ github.event.pull_request.number || 0 }}
